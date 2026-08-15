@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="petSuite">
+<listeners>
+<listener class-name="api.utilities.ExtentReportListener"/>
+
+</listeners>
+  <test thread-count="5" name="Pettest">
+    <classes>
+     <!--<class name="api.test.testUser"/>--> 
+      <class name="api.test.testUser2"/>
+   <!--<class name="api.test.DDtestcases"/>-->   
+    </classes>
+  </test> <!-- Pettest -->
+</suite> <!-- petSuite -->
